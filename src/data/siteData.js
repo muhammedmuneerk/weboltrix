@@ -1,5 +1,5 @@
 import heroStudio from "../assets/mmk-hero-studio.jpg";
-import logoSquare from "../assets/logos/weboltrix-bgremoved.png";
+import logoSquare from "../assets/logos/weboltrix-monochrome-bgremoved.png";
 import logoWide from "../assets/logos/MMKWebsites-Logo-crop-2--2-1-bgremoved.png";
 import mmkShopImage from "../assets/preview/screens.png";
 import amorWeddingsImage from "../assets/preview/AmorWeddings-Preview.png";
