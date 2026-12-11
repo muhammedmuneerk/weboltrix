@@ -59,28 +59,34 @@
  * These examples are inactive comments. Preserve selectors and formulas;
  * author a theme by changing root pigments, role inputs and intentional scopes.
  */
+/* BLACK / WHITE / BLUE THEME ("Weboltrix"): black-dominant canvas and charcoal surface
+ * ladder, crisp white type, white selected states and selective white callouts,
+ * electric-blue actions/links/focus/selection, deep-blue ambient fields in hero and CTA,
+ * blue hover borders. Blue targets ~10% of the page; neutrals stay in charge. No other hue.
+ * The brand asset surface stays transparent: the logo is never plated, filtered or tinted.
+ * Alpha floors lift dim text to >=4.5:1 on black and charcoal. */
 :root {
-  --content-alpha-floor: 0;
-  --contrast-alpha-floor: 0;
-  --media-alpha-floor: 0;
-  --line-alpha-floor: 0;
-  --focus-ring-alpha-floor: 0;
+  --content-alpha-floor: .58;
+  --contrast-alpha-floor: .62;
+  --media-alpha-floor: .7;
+  --line-alpha-floor: .12;
+  --focus-ring-alpha-floor: .75;
   --scrim-alpha-floor: 0;
   --brand-asset-surface: transparent;
-  --focus-outline-rgb: var(--rgb-ivory);
-  --focus-ring-rgb: var(--rgb-white);
+  --focus-outline-rgb: var(--rgb-blue-400);
+  --focus-ring-rgb: var(--rgb-blue-400);
   --focus-default-rgb: var(--rgb-rgb-59-130-246);
-  --focus-offset: rgb(var(--rgb-white));
+  --focus-offset: rgb(var(--rgb-neutral-005));
   --mask-solid: rgb(var(--rgb-black));
   --motion-muted-alpha: .5;
   --motion-caption-alpha: .6;
   --motion-border-alpha: .2;
   --motion-word-opacity: .16;
   --motion-phrase-opacity: .2;
-  --motion-label-opacity: .35;
-  --selection-bright-rgb: var(--rgb-white);
+  --motion-label-opacity: .5;
+  --selection-bright-rgb: var(--rgb-blue-450);
   --content-rgb: var(--rgb-white);
-  --heading-rgb: var(--rgb-ivory);
+  --heading-rgb: var(--rgb-white);
   --on-emphasis-rgb: var(--rgb-neutral-005);
   --on-emphasis-soft-rgb: var(--rgb-black);
   --line-rgb: var(--rgb-white);
@@ -90,62 +96,62 @@
   --canvas-rgb: var(--rgb-neutral-005);
   --emphasis-rgb: var(--rgb-ivory);
   --emphasis-panel-rgb: var(--rgb-white);
-  --signal-rgb: var(--rgb-ivory);
-  --action-rgb: var(--rgb-ivory);
-  --action-bright-rgb: var(--rgb-white);
-  --action-foreground-rgb: var(--rgb-neutral-005);
+  --signal-rgb: var(--rgb-blue-400);
+  --action-rgb: var(--rgb-blue-500);
+  --action-bright-rgb: var(--rgb-blue-450);
+  --action-foreground-rgb: var(--rgb-white);
   --inverse-action-rgb: var(--rgb-black);
   --inverse-action-alt-rgb: var(--rgb-neutral-005);
   --inverse-foreground-rgb: var(--rgb-white);
   --inverse-heading-rgb: var(--rgb-ivory);
   --inverse-hover-rgb: var(--rgb-neutral-038);
-  --selection-rgb: var(--rgb-ivory);
-  --on-selection-rgb: var(--rgb-neutral-005);
+  --selection-rgb: var(--rgb-blue-500);
+  --on-selection-rgb: var(--rgb-white);
   --scrim-rgb: var(--rgb-black);
-  --glow-rgb: var(--rgb-white);
+  --glow-rgb: var(--rgb-blue-500);
   --shadow-rgb: var(--rgb-black);
   --media-content-rgb: var(--rgb-white);
-  --media-heading-rgb: var(--rgb-ivory);
+  --media-heading-rgb: var(--rgb-white);
   --editorial-content-rgb: var(--rgb-linen);
-  --editorial-accent-rgb: var(--rgb-gold);
+  --editorial-accent-rgb: var(--rgb-blue-400);
   --surface-editorial-rgb: var(--rgb-neutral-014);
   --surface-sidebar-rgb: var(--rgb-neutral-008);
-  --on-selection-alt-rgb: var(--rgb-neutral-010);
+  --on-selection-alt-rgb: var(--rgb-white);
   --surface-recessed-rgb: var(--rgb-neutral-013);
   --surface-media-frame-rgb: var(--rgb-neutral-016);
-  --surface-hero-mid-rgb: var(--rgb-neutral-018);
+  --surface-hero-mid-rgb: var(--rgb-blue-900);
   --surface-panel-rgb: var(--rgb-neutral-020);
   --surface-control-idle-rgb: var(--rgb-neutral-024);
   --surface-raised-rgb: var(--rgb-neutral-029);
-  --surface-control-active-rgb: var(--rgb-neutral-048);
+  --surface-control-active-rgb: var(--rgb-blue-800);
   --muted-solid-rgb: var(--rgb-neutral-184);
-  --ambient-rgb: var(--rgb-neutral-188);
+  --ambient-rgb: var(--rgb-blue-600);
   --object-base-rgb: var(--rgb-stone-200);
   --object-edge-rgb: var(--rgb-stone-300);
   --subtle-solid-rgb: var(--rgb-stone-100);
-  --emphasis-content-rgb: var(--rgb-white);
-  --footer-heading-rgb: var(--rgb-ivory);
+  --emphasis-content-rgb: var(--rgb-neutral-010);
+  --footer-heading-rgb: var(--rgb-white);
   --footer-content-rgb: var(--rgb-white);
   --footer-layer-rgb: var(--rgb-white);
   --footer-line-rgb: var(--rgb-white);
   --footer-surface-rgb: var(--rgb-black);
-  --cta-heading-rgb: var(--rgb-ivory);
+  --cta-heading-rgb: var(--rgb-white);
   --cta-content-rgb: var(--rgb-white);
   --cta-layer-rgb: var(--rgb-white);
-  --cta-line-rgb: var(--rgb-white);
+  --cta-line-rgb: var(--rgb-blue-400);
   --cta-base-rgb: var(--rgb-neutral-005);
-  --cta-mid-rgb: var(--rgb-neutral-018);
+  --cta-mid-rgb: var(--rgb-blue-800);
   --media-layer-rgb: var(--rgb-white);
   --media-line-rgb: var(--rgb-white);
   --media-layer-alpha-floor: 0;
   --layer-alpha-floor: 0;
-  --media-badge-surface: transparent;
-  --caption-opacity: .45;
-  --secondary-label-opacity: .6;
+  --media-badge-surface: rgba(var(--rgb-black), .6);
+  --caption-opacity: .6;
+  --secondary-label-opacity: .62;
   --inactive-card-opacity: .6;
-  --action-hover-rgb: var(--rgb-white);
-  --action-hover-foreground-rgb: var(--rgb-neutral-005);
-  --action-on-selection-soft-rgb: var(--rgb-black);
+  --action-hover-rgb: var(--rgb-blue-600);
+  --action-hover-foreground-rgb: var(--rgb-white);
+  --action-on-selection-soft-rgb: var(--rgb-white);
 }
 
 /* Context inputs first. These selectors only assign colors, never structure. */
@@ -161,6 +167,9 @@
 :where(.bg-emphasis.text-on-emphasis, .bg-emphasis-panel.text-on-emphasis-soft) {
   --heading-rgb: var(--on-emphasis-rgb);
   --content-rgb: var(--emphasis-content-rgb);
+  /* Black/White/Blue: callouts are white surfaces, so icons and focus use the deeper blue. */
+  --signal-rgb: var(--rgb-blue-600);
+  --focus-outline-rgb: var(--rgb-blue-600);
   color: rgb(var(--on-emphasis-rgb));
 }
 :where(.bg-selection) {
@@ -384,6 +393,20 @@
   --button-dark-border: var(--line-a015);
   --button-dark-hover-surface: var(--layer-a01);
   --button-dark-hover-border: var(--line-a035);
+}
+
+/* Blue refinement (additive; original aliases above are untouched). Hover edges turn blue on
+ * cards and secondary buttons only; resting borders, washes and layers stay neutral. */
+:root, :where([data-color-context], [data-color-scope], .bg-emphasis.text-on-emphasis,
+  .bg-emphasis-panel.text-on-emphasis-soft, .bg-selection) {
+  --card-hover-border: var(--signal-a05);
+  --button-dark-hover-border: var(--signal-a06);
+  --cta-secondary-hover-border: var(--signal-a06);
+}
+/* CTA sits on a deep-blue field: a brighter electric hover keeps the button edge visible there. */
+[data-color-scope="cta"] {
+  --action-hover-rgb: var(--rgb-blue-450);
+  --signal-rgb: var(--rgb-blue-300);
 }
 
 /* Foreground must track a changed hover background, including inherited children. */

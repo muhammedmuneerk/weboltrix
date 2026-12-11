@@ -9,14 +9,17 @@
  * cannot be changed here; use the media and brand-asset roles in assignments.
  * Only these two CSS files are the future theme editing interface.
  *
+ * THEME: Weboltrix Black / White / Blue. Only neutral blacks, whites and pure blues are used.
+ * Legacy warm pigment NAMES (gold, ivory, linen, stone) are kept for compatibility; their VALUES
+ * are retuned (gold is now blue) so no warm hue exists in this theme.
  * Current approved palette. RGB channels are the single source for every solid and alpha.
  * Neutral suffixes are the original 0–255 channel values; a0xxx is the exact alpha.
  * Do not round alpha values or merge nearby shades. */
 :root {
   --rgb-black: 0, 0, 0;
-  --rgb-gold: 201, 168, 76;
-  --rgb-ivory: 245, 243, 239;
-  --rgb-linen: 245, 240, 232;
+  --rgb-gold: 96, 150, 255;
+  --rgb-ivory: 245, 245, 245;
+  --rgb-linen: 240, 240, 240;
   --rgb-neutral-005: 5, 5, 5;
   --rgb-neutral-008: 8, 8, 8;
   --rgb-neutral-010: 10, 10, 10;
@@ -31,13 +34,25 @@
   --rgb-neutral-048: 48, 48, 48;
   --rgb-neutral-184: 184, 184, 184;
   --rgb-neutral-188: 188, 188, 188;
-  --rgb-rgb-156-163-175: 156, 163, 175;
-  --rgb-rgb-229-231-235: 229, 231, 235;
+  --rgb-rgb-156-163-175: 156, 156, 156;
+  --rgb-rgb-229-231-235: 229, 229, 229;
   --rgb-rgb-59-130-246: 59, 130, 246;
-  --rgb-stone-100: 231, 227, 219;
-  --rgb-stone-200: 207, 203, 193;
-  --rgb-stone-300: 185, 181, 171;
+  --rgb-stone-100: 232, 232, 232;
+  --rgb-stone-200: 208, 208, 208;
+  --rgb-stone-300: 186, 186, 186;
   --rgb-white: 255, 255, 255;
+
+  /* ---- WEBOLTRIX BLACK / WHITE / BLUE THEME: added pigment channels ----------
+   * Blacks, charcoals and whites are the existing neutral channels above.
+   * Blue is the only chroma: hues stay in the 217-226 degree band (pure blue,
+   * never cyan/teal or indigo/violet). Mapped to roles in assignments.css. */
+  --rgb-blue-300: 128, 172, 255;  /* light blue: small signal text on blue-tinted fields */
+  --rgb-blue-400: 96, 150, 255;   /* bright blue: text/icons/links on black */
+  --rgb-blue-450: 45, 104, 255;   /* electric blue: bright action */
+  --rgb-blue-500: 37, 99, 235;    /* electric blue: primary action */
+  --rgb-blue-600: 29, 78, 216;    /* deep blue: action hover, icons on white */
+  --rgb-blue-800: 10, 26, 70;     /* deep blue: active controls, CTA ambient field */
+  --rgb-blue-900: 8, 20, 52;      /* blue-black: hero ambient field */
 
   /* Reusable full-color references (including the original alpha variations). */
   --color-black: rgb(var(--rgb-black));
@@ -148,4 +163,13 @@
   --color-white-a08: rgba(var(--rgb-white), 0.8);
   --color-white-a082: rgba(var(--rgb-white), 0.82);
   --color-white-a085: rgba(var(--rgb-white), 0.85);
+
+  /* Black/white/blue theme: reusable blue references. */
+  --color-blue-300: rgb(var(--rgb-blue-300));
+  --color-blue-400: rgb(var(--rgb-blue-400));
+  --color-blue-450: rgb(var(--rgb-blue-450));
+  --color-blue-500: rgb(var(--rgb-blue-500));
+  --color-blue-600: rgb(var(--rgb-blue-600));
+  --color-blue-800: rgb(var(--rgb-blue-800));
+  --color-blue-900: rgb(var(--rgb-blue-900));
 }
